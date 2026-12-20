@@ -1,0 +1,17 @@
+# Downloaded data and runtime state
+raw/
+*.part
+download_state.json
+qc_report.json
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
